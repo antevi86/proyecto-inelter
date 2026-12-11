@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inelter | Contacto y presupuestos</title>
+</head>
+<body>
+    <header>
+        <h1>Inelter - Suministros Eléctricos</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="catalogo.html">Catálogo</a></li>
+                <li><a href="contacto.html" aria-current="page">Contacto</a></li>
+                <li><a href="galeria/galeria.html">Galería</a></li>
+                <li><a href="tabla.html">Tabla Técnica</a></li>
+                <li><a href="formulario.html">Formulario</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h2>Solicitud de Presupuesto y Contacto</h2>
+            <p>Completa el formulario y nos pondremos en contacto contigo en un plazo máximo de 24 horas laborales.</p>
+            <form action="#" method="post">
+                <fieldset>
+                    <legend>Datos personales y de contacto</legend>
+
+                    <p>
+                        <label for="nombre">Nombre completo:</label>
+                        <input type="text" id="nombre" name="nombre" required placeholder="Ej. Juan Pérez">
+                    </p>
+
+                    <p>
+                        <label for="email">Correo electrónico:</label>
+                        <input type="email" id="email" name="email" required placeholder="ejemplo@correo.com">
+                    </p>
+
+                    <p>
+                        <label for="telefono">Teléfono de contacto:</label>
+                        <input type="tel" id="telefono" name="telefono" placeholder="600 000 000">
+                    </p>
+                </fieldset>
+                <fieldset>
+                    <legend>Detalles de la solicitud</legend>
+
+                    <p>
+                        <label for="tipo-servicio">Tipo de consulta o instalación:</label>
+                        <select id="tipo-servicio" name="tipo_servicio">
+                            <option value="presupuesto">Presupuesto de material</option>
+                            <option value="tecnica">Asesoramiento técnico</option>
+                            <option value="cuadro">Diseño de cuadro eléctrico</option>
+                            <option value="otro">Otro motivo</option>
+                        </select>
+                    </p>
+
+                    <p>
+                        <label for="mensaje">Descripción o detalles del proyecto:</label>
+                        <textarea id="mensaje" name="mensaje" rows="4" cols="50" placeholder="Indica los materiales o dudas sobre la instalación..."></textarea>
+                    </p>
+                </fieldset>
+                <p>
+                    <input type="checkbox" id="privacidad" name="privacidad" required>
+                    <label for="privacidad">Acepto la política de privacidad y el tratamiento de mis datos.</label>
+                </p>
+
+                <p>
+                    <button type="submit">Enviar solicitud</button>
+                    <button type="reset">Borrar formulario</button>
+                </p>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 Inelter - LMSGI Quincena 4</p>
+    </footer>
+</body>
+</html>

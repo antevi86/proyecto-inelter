@@ -1,0 +1,46 @@
+<form action="suscripcion" method="post">
+    <p>
+        <label for="correo">Correo electrónico</label>
+        <input type="text"
+        id="correo"
+        name="correo"
+        required>
+    </p>
+    <p>
+        <label for="contraseña">Contraseña:</label>
+        <input type="text"
+        id="contraseña"
+        name="contraseña"
+        min="8">
+    </p>
+    <p>
+        <label for="especialidad">Especialidad</label>
+        <input type="text"
+        id="especialidad"
+        name="especialidad">
+        <option value="">
+            <ol>
+                <li>Electricidad</li>
+                <li>atomatozacion</li>
+                <li>electricidad</li>
+            </ol>
+        </option>
+    </p>
+    <fieldset>
+        <legend>Temas de interes</legend>
+        <p>
+            <label for="casilla verificacion">Casilla verificacion</label>
+            <input type="text"
+            id="casilla verificacion"
+            name="casilla verificacion"
+            >
+            <option value="">
+            <ol>
+                <li>Normativa REBT</li>
+                <li>Domotica</li>
+            </ol>
+        </option>
+        </p>
+    </fieldset>
+    <button>Enviar</button>
+</form>

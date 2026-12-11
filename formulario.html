@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" >
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" >
+    <title>Inelter | Formulario</title>
+  </head>
+  <body>
+    <header>
+      <h1>Inelter - Suministros Eléctricos</h1>
+      <nav>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="catalogo.html">Catálogo</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+          <li><a href="galeria/galeria.html">Galería</a></li>
+          <li><a href="tabla.html">Tabla Técnica</a></li>
+          <li><a href="formulario.html" aria-current="page">Formulario</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <form action="" method="get">
+        <fieldset>
+          <legend>Datos personales y de contacto</legend>
+          <p>
+            <label for="email">Correo electrónico:</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              required
+              placeholder="ejemplo@correo.com"
+            >
+          </p>
+
+          <p>
+            <label for="telefono">Teléfono</label>
+            <input
+              type="tel"
+              id="telefono"
+              name="telefono"
+              required
+              placeholder="+34 111 222 333"
+              pattern="^\+34 [0-9]{3} [0-9]{3} [0-9]{3}$"
+              aria-describedby="ayuda-tel"
+            >
+            <small id="ayuda-tel">Formato: +34 666 777 888</small>
+          </p>
+
+          <p>
+            <label for="nacimiento">Fecha de nacimiento</label>
+            <input
+              type="date"
+              id="nacimiento"
+              name="nacimiento"
+              required
+              max="2008-11-23"
+              aria-describedby="ayuda-nacimiento"
+            >
+            <small id="ayuda-nacimiento">Indica tu fecha de nacimiento.</small>
+          </p>
+
+          <p>
+            <label for="password">Contraseña:</label>
+            <input
+              type="password"
+              id="password"
+              name="password"
+              required
+              minlength="8"
+              aria-describedby="ayuda-password"
+            >
+            <small id="ayuda-password"
+              >Debe contener al menos 8 caracteres.</small
+            >
+          </p>
+        </fieldset>
+        <button type="submit">Enviar</button>
+      </form>
+    </main>
+  </body>
+</html>
